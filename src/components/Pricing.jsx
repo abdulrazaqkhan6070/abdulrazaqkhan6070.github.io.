@@ -1,35 +1,35 @@
-// Fill in 'price' later, for example 'PKR 20,000' or '$150'.
-// While it is empty, the card shows "Quote on request".
+// Prices are introductory. Update the 'price' values as your rates change.
+// If a price is empty, the card shows "Quote on request".
 const plans = [
   {
     name: 'Basic FAQ Chatbot',
     bestFor: 'Businesses with common questions about timings, fees, products or services.',
     includes: 'Predefined question-and-answer chatbot, website embed, up to 2 rounds of revisions.',
-    price: '',
+    price: '$75',
   },
   {
     name: 'RAG-Based Chatbot',
     bestFor: 'Businesses with documents, policies or catalogues that customers ask about.',
     includes: 'Chatbot that answers from your documents, with a fallback when it does not know.',
-    price: '',
+    price: '$150',
   },
   {
     name: 'AI Automation',
     bestFor: 'Teams doing repetitive work across email, spreadsheets and other tools.',
     includes: 'An n8n workflow connecting your tools, with a human approval step where needed.',
-    price: '',
+    price: '$100',
   },
   {
     name: 'Custom AI Application',
     bestFor: 'Ideas that need a custom web app with AI features.',
     includes: 'Planning, a working web application, and handover after testing.',
-    price: '',
+    price: '$300',
   },
   {
     name: 'Computer Vision Solution',
     bestFor: 'Detecting people or objects from camera images or video.',
     includes: 'A detection system built around your cameras and rules, with alerts.',
-    price: '',
+    price: '$300',
   },
 ]
 
@@ -50,7 +50,9 @@ function Pricing() {
         <p className="section-intro">
           Projects are a one-time development fee, with optional monthly
           maintenance if you want ongoing updates and support. Every project
-          is quoted after we discuss what you need.
+          is quoted after we discuss what you need. Prices shown are
+          introductory rates for my first clients, and lower rates are
+          available for clients in Pakistan.
         </p>
         <div className="service-grid">
           {plans.map((p) => (
